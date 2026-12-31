@@ -1118,7 +1118,7 @@ p {
   -webkit-transform: translateY(0) translateX(0);
   -ms-transform: translateY(0) translateX(0);
   transform: translateY(0) translateX(0);
-  height: 290px;
+  height: 230px;
 }
 .go-home .see-projects {
   -webkit-transform: translateX(-15%);
