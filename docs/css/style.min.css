@@ -1338,12 +1338,12 @@ p {
   letter-spacing: 0.42px;
 }
 .animate__delay-44s {
-  -webkit-animation-delay: 4s !important;
-  animation-delay: 4s !important;
+  -webkit-animation-delay: 1.5s !important;
+  animation-delay: 1.5s !important;
 }
 .animate__delay-8s {
-  -webkit-animation-delay: 7s !important;
-  animation-delay: 7s !important;
+  -webkit-animation-delay: 2s !important;
+  animation-delay: 2s !important;
 }
 .animate__delay-7s {
   -webkit-animation-delay: 6.5s !important;
@@ -1879,7 +1879,8 @@ li {
   display: -ms-flexbox;
   display: flex;
 }
-.soc-wrap a {
+.soc-wrap a,
+.soc-wrap span {
   text-decoration: none;
   display: block;
   margin-left: 10px;

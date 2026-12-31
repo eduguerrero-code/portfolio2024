@@ -51,7 +51,7 @@ $(function(){
 });
 
 
-var postion = $('.logos').offset().top,
+var postion = $('.logos').length ? $('.logos').offset().top : 0,
     height = $('.logos').height();
 $(document).on('scroll', function (){
   var scroll = $(document).scrollTop();
