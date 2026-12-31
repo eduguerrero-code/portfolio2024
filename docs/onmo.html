@@ -51,7 +51,9 @@ document.querySelector('.year').textContent = new Date().getFullYear();
 document.querySelectorAll('.vw').forEach(function (box) {
   var video = box.querySelector('video'), button = box.querySelector('button'), name = button.getAttribute('aria-label').replace('Play', '');
   box.addEventListener('click', function () { if (video.paused) { video.play(); } else { video.pause(); } });
-  video.addEventListener('play', function () { box.classList.add('on'); button.setAttribute('aria-label', 'Pause' + name); });
+  video.addEventListener('play', function () {
+    document.querySelectorAll('.vw video').forEach(function (other) { if (other !== video) { other.pause(); } });
+    box.classList.add('on'); button.setAttribute('aria-label', 'Pause' + name); });
   video.addEventListener('pause', function () { box.classList.remove('on'); button.setAttribute('aria-label', 'Play' + name); });
 });
 </script>

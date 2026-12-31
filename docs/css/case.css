@@ -65,6 +65,7 @@ nav a{text-decoration:none}nav a:hover{text-decoration:underline;text-underline-
 .more a{display:flex;align-items:center;gap:calc(28*var(--u));text-decoration:none;color:#444;line-height:1.4}.more a b{display:block;color:#1d1d1d;font-size:max(18px,calc(24*var(--u)));line-height:1.25;margin-bottom:4px}.more a:hover b{text-decoration:underline;text-underline-offset:5px}
 .mini{flex:none;position:relative;overflow:hidden;width:calc(240*var(--u));height:calc(170*var(--u));border-radius:14px}.mini img{position:absolute;left:50%;top:calc(26*var(--u));width:calc(130*var(--u));transform:translateX(-50%);border-radius:calc(16*var(--u))}
 .foot nav{display:flex;gap:26px;padding:0;font-size:15px;font-weight:400}
+.three .c3+figcaption{margin-top:calc(30.5*var(--u))}
 .con{margin-top:calc(24*var(--u));padding-top:calc(16*var(--u));border-top:3px solid var(--c);line-height:1.5}.con b{display:block;margin-bottom:4px}
 .persona{background:#E9EBF1;border-radius:14px;padding:calc(40*var(--u))}.persona>div b{display:block;font-size:max(20px,calc(28*var(--u)));line-height:1.2}.persona>div span{color:#444}.persona dl{display:grid;grid-template-columns:1fr 1fr;gap:calc(28*var(--u)) calc(40*var(--u));margin-top:calc(28*var(--u))}.persona dt{font-weight:700}.persona dd{color:#444;line-height:1.45}
 @media(max-width:1240px){.facts div:nth-child(2){display:none}.facts.k div:nth-child(2){display:block}.facts.k div:nth-child(1){display:none}.facts.o div:nth-child(1){display:block}.facts.o div:nth-child(2){display:none}}
