@@ -3080,3 +3080,22 @@ iframe {
     margin-bottom: 30px;
   }
 }
+.footer__menu {
+  display: flex;
+  gap: 24px;
+}
+@media (max-width: 767px) {
+  .go-home {
+    position: static;
+  }
+  .go-home .social-fix {
+    flex-direction: row;
+    justify-content: center;
+    gap: 20px;
+    height: auto;
+    padding: 0 0 48px;
+  }
+  .go-home .social-fix a {
+    margin: 0;
+  }
+}
